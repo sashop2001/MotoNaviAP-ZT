@@ -18,5 +18,5 @@ All versions and what changed: [Releases](https://github.com/sashop2001/MotoNavi
 
 ## Notes
 
-- This edition does not project Android Auto through OpenLauncher.
+- Android Auto inside OpenLauncher works with an OpenLauncher PRO licence. You enter it in the app: "OpenLauncher settings on the phone" → Settings → "Licence". Without a licence Android Auto works on the factory dash as before.
 - Install the APK on the phone (allow installing from this source when Android asks). Newer releases install over the old one.
